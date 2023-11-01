@@ -86,6 +86,5 @@
 | `ncpd` | `ma_wbr_jpn_16`     | `Westbrook`    | `JapanTown`      | Assault in Progress: Neutralize the perps and secure evidence.               |
 | `ncpd` | `ma_wbr_jpn_19`     | `Westbrook`    | `JapanTown`      | Assault in Progress: Neutralize the perps and secure evidence.               |
 | `ncpd` | `ma_wbr_jpn_20`     | `Westbrook`    | `JapanTown`      | Suspected Organized Crime Activity: Secure the area. Use of force permitted. |
-| `ncpd` | `ma_wbr_nok_01`     | `Westbrook`    | `NorthOaks`      | Reported Crime: Neutralize any ongoing threat and secure evidence.           |
 | `ncpd` | `ma_wbr_nok_04`     | `Westbrook`    | `NorthOaks`      | Assault in Progress: Neutralize the perps and secure evidence.               |
 | `ncpd` | `ma_wbr_nok_05`     | `Westbrook`    | `NorthOaks`      | Suspected Organized Crime Activity: Secure the area. Use of force permitted. |
